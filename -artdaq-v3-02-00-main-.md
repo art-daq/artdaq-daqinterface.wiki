@@ -22,7 +22,7 @@ you have an installation of the artdaq-demo package which is based on
 artdaq v3. If you don’t already have such an installation, you can just
 create a new directory, cd into it, and execute the following:
 
-    wget https://cdcvs.fnal.gov/redmine/projects/artdaq-demo/repository/revisions/da3dbe9cf38923581a07544831442b1ad0f3df1d/raw/tools/quick-mrb-start.sh
+    wget https://github.com/art-daq/artdaq-demo/repository/revisions/da3dbe9cf38923581a07544831442b1ad0f3df1d/raw/tools/quick-mrb-start.sh
     chmod +x quick-mrb-start.sh
     ./quick-mrb-start.sh --tag=v3_02_00
 
@@ -110,7 +110,7 @@ and you’ll see something like the following:
     * The command was successful
     * To launch, just type "DAQInterface &" (excluding quotes, ampersand optional)
     * Output will be logged in /tmp/daqinterface_<your username>/DAQInterface_port<N>.log, where <N> is the port DAQInterface is listening on
-    * Help is available at https://cdcvs.fnal.gov/redmine/projects/artdaq-utilities/wiki/Artdaq-daqinterface
+    * Help is available at https://github.com/art-daq/artdaq_utilities/wiki/Artdaq-daqinterface
 
   
 so then we type

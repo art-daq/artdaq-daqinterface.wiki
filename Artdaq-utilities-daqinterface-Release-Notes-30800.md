@@ -9,7 +9,7 @@ before start and just after stop
 ## Reference
 
 -   DAQInterface instructions:
-    https://cdcvs.fnal.gov/redmine/projects/artdaq-utilities/wiki/Artdaq-daqinterface
+    https://github.com/art-daq/artdaq_utilities/wiki/Artdaq-daqinterface
 -   Downloads:
     https://scisoft.fnal.gov/scisoft/packages/artdaq_daqinterface/v3_08_00
 

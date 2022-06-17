@@ -19,7 +19,7 @@ you already have an installation of the artdaq-demo package which is
 based on artdaq v3. If you don’t already have an artdaq-demo
 installation, you can just execute the following:
 
-    wget https://cdcvs.fnal.gov/redmine/projects/artdaq-demo/repository/revisions/develop/raw/tools/quick-mrb-start.sh
+    wget https://github.com/art-daq/artdaq-demo/repository/revisions/develop/raw/tools/quick-mrb-start.sh
     chmod +x quick-mrb-start.sh
     ./quick-mrb-start.sh --tag=v3_07_01   # Use v3_07_01 because artdaq v3_07_00 - as opposed to DAQInterface v3_07_00 - is deprecated
 
@@ -135,7 +135,7 @@ following:
     * To launch, just type "DAQInterface &" (excluding quotes, ampersand optional)
     * Output will be logged in /tmp/daqinterface_jcfree/DAQInterface_partition<N>.log, where <N> 
       is the partition the DAQInterface instance is on
-    * You're encouraged to read the DAQInterface Manual at https://cdcvs.fnal.gov/redmine/projects/artdaq-utilities/wiki/Artdaq-daqinterface
+    * You're encouraged to read the DAQInterface Manual at https://github.com/art-daq/artdaq_utilities/wiki/Artdaq-daqinterface
 
   
 so then we type

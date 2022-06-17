@@ -28,5 +28,5 @@ file, and replace the line
   
 with whatever setup commands are needed to set up the database. For info
 on the artdaq database, you can take a look at its wiki,
-https://cdcvs.fnal.gov/redmine/projects/artdaq-database/wiki, or contact
+https://github.com/art-daq/artdaq-database/wiki, or contact
 its creator, Gennadiy Lukhanin, at lukhanin@fnal.gov.

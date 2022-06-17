@@ -123,5 +123,5 @@ Finally, if you wish to use different subsystems in your DAQ - described
 essentially as a “feature of artdaq which allows different parts of
 detector data to be incorporated into the data stream at different
 times” on the artdaq wiki at
-https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki/Subsystems - click
+https://github.com/art-daq/artdaq/wiki/Subsystems - click
 [[Daqinterface develop subsystem instructions \| here]].

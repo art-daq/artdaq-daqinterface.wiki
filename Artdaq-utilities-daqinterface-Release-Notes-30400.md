@@ -10,7 +10,7 @@ typed on.
 ## Reference
 
 -   DAQInterface instructions:
-    https://cdcvs.fnal.gov/redmine/projects/artdaq-utilities/wiki/Artdaq-daqinterface
+    https://github.com/art-daq/artdaq_utilities/wiki/Artdaq-daqinterface
 -   Downloads:
     http://scisoft.fnal.gov/scisoft/packages/artdaq_utilities_daqinterface/v3_04_00
 

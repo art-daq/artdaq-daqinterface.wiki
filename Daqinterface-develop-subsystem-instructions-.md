@@ -2,7 +2,7 @@ Subystems, in the context of the artdaq ecosystem, can be described as a
 “feature of artdaq which allows different parts of detector data to be
 incorporated into the data stream at different times” (see the relevant
 section of the artdaq wiki,
-https://cdcvs.fnal.gov/redmine/projects/artdaq/wiki/Subsystems, for
+https://github.com/art-daq/artdaq/wiki/Subsystems, for
 more). If you wish to take advantage of subsystems in your experiment’s
 artdaq workflow, you’ll need to provide information to DAQInterface
 assigning the artdaq processes to different subsystems and additionally

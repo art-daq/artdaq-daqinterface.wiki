@@ -36,7 +36,7 @@ d764444056d1c343adfe88ab91700aac23e3dfc6*
 
 In one terminal:
 
-    git clone ssh://p-artdaq-utilities@cdcvs.fnal.gov/cvs/projects/artdaq-utilities-daqinterface <name of directory which doesn't already exist>
+    git clone https://github.com/art-daq/artdaq_daqinterface.git <name of directory which doesn't already exist>
     mkdir <name of another directory which doesn't already exist>
     cd <name of another directory which doesn't already exist>
     cp -p <name of directory which doesn't already exist>/docs/user_sourcefile_example .
